@@ -14,6 +14,15 @@ Not all customers are equal — some drive disproportionate revenue, some are on
 
 **Key finding:** The "At Risk" segment represents just **8.7% of the customer base** but drives approximately **25% of total revenue** — making it the top priority for win-back campaigns.
 
+
+**Results in POWER BI Dashboard**
+
+<img width="1137" height="609" alt="Screenshot 2026-07-27 at 3 44 12 PM" src="https://github.com/user-attachments/assets/a0f40e2a-3440-4ff0-83d3-2045137aca4d" />
+
+
+<img width="1137" height="609" alt="Screenshot 2026-07-27 at 3 44 33 PM" src="https://github.com/user-attachments/assets/697f1c63-ad49-409e-9545-6bd65d1399ca" />
+
+
 ---
 
 ## Dataset

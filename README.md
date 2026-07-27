@@ -1,4 +1,4 @@
-# Customer RFM Segmentation & At-Risk Revenue Analysis
+# Customer RFM Segmentation & At-Risk Revenue Analysis BigQuery,POWER BI, Adv SQL, Python
 
 An end-to-end customer segmentation project using **SQL (BigQuery)**, **Python (K-Means clustering)**, and **Power BI (DAX + dashboarding)** to identify high-value and at-risk customers from e-commerce transaction data.
 

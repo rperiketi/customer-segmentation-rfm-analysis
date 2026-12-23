@@ -1,3 +1,5 @@
+CREATE TABLE
+`customer-segmentation-503702.rfm_analysis.rfm_scored` AS
 WITH valid_orders AS (
   -- Clean base: exclude cancelled/returned orders, only completed revenue
   SELECT
